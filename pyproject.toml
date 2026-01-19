@@ -1,0 +1,10 @@
+[project]
+name = "labelme-uv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "labelme>=5.10.1",
+    "labelme2yolo>=0.3.1",
+]
